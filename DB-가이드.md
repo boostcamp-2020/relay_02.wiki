@@ -6,7 +6,6 @@
 
 ## 스키마
 
-(스키마 이미지 업로드)
 ![image](https://user-images.githubusercontent.com/43347250/89639209-1ab05f00-d8e8-11ea-9005-5d8628255819.png)
 
 #### TABLE 01 : log
