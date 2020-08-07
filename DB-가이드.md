@@ -7,6 +7,7 @@
 ## 스키마
 
 (스키마 이미지 업로드)
+![https://github.com/boostcamp-2020/relay_02/blob/master/db_schema.png?raw=true](image.png)
 
 #### TABLE 01 : log
 Column (log_id(pk), timestamp, user_id, message)
