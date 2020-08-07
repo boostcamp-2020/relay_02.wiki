@@ -51,9 +51,9 @@ closeDatabase();    // 필수
 
 
 #### ChattingLog 클래스 함수
-1. `insert(user_id, message)` : `user_id`와 `message`를 받아 `log` 테이블에 저장
+1. `insert(user_id, message)` : `user_id`와 `message`를 받아 `log` 테이블에 저장 
+  - => `user` 현재는 테이블과의 관계가 딱히 없기 때문에 일부러 `user_id` 대신 `nickname`을 활용해 저장하였다. `sqlite3`은 테이블 생성시 선언한 컬럼의 타입을 체크하지 않는다.
 
-=> `user` 현재는 테이블과의 관계가 딱히 없기 때문에 일부러 `user_id` 대신 `nickname`을 활용해 저장하였다. `sqlite3`은 테이블 생성시 선언한 컬럼의 타입을 체크하지 않는다.
 2. `findByUserId(user_id)` : `user_id`에 해당하는 채팅 로그를 전부 찾아서 반환 
 3. `findAll()` : 채팅 로그 테이블의 모든 행을 반환
 4. `update(log_id, user_id, message)` : `log_id`에 해당하는 `row`의 `user_id` 값과 `message` 값을 전달인자의 값으로 대체
